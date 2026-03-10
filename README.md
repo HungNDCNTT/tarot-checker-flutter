@@ -161,3 +161,4 @@ Home Screen
 - File `.env` đã được thêm vào `.gitignore` — **không commit API key**
 - Hình ảnh lá bài là tùy chọn — app hoạt động bình thường với placeholder
 # tarot-checker-flutter
+# tarot-checker-flutter
