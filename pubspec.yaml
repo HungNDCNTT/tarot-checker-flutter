@@ -1,0 +1,53 @@
+name: tarrot_checker
+description: "Tarot Checker - Mystical Tarot Reading App with AI"
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.11.1
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+
+  # State Management
+  provider: ^6.1.2
+
+  # AI Integration
+  google_generative_ai: ^0.4.6
+
+  # Environment Variables
+  flutter_dotenv: ^5.2.1
+
+  # Local Storage
+  shared_preferences: ^2.3.4
+
+  # Internationalization
+  intl: ^0.20.2
+
+  # UI & Animations
+  flip_card: ^0.7.0
+  flutter_animate: ^4.5.2
+
+  # HTTP client for Groq API
+  http: ^1.2.2
+
+  # Icons
+  cupertino_icons: ^1.0.8
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - .env
+    - assets/cards/
+    - assets/app_logo.png
+    - assets/banner.png

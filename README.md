@@ -152,14 +152,3 @@ Home Screen
 | Platforms | Android & iOS |
 
 ---
-
-## ⚠️ Lưu Ý
-
-- App cần ít nhất **1 API key** (Groq hoặc Gemini) để sử dụng tính năng giải bài AI
-- Groq free tier: ~14,400 requests/ngày (khuyên dùng)
-- Gemini free tier: ~20 requests/ngày  
-- File `.env` đã được thêm vào `.gitignore` — **không commit API key**
-- Hình ảnh lá bài là tùy chọn — app hoạt động bình thường với placeholder
-# tarot-checker-flutter
-# tarot-checker-flutter
-# tarot-checker-flutter
